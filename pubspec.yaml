@@ -1,0 +1,163 @@
+name: reckit_flutter_task
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # Base
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  devicelocale: ^0.8.2
+  permission_handler: ^12.0.1
+  device_info_plus: ^12.2.0
+  universal_platform: ^1.1.0
+  synchronized: ^3.4.0
+  logging: ^1.3.0
+
+  # Widgets & UI
+  fluttertoast: ^9.0.0
+  skeletonizer: ^2.1.0+1
+  dropdown_button2: ^2.3.9
+  avatar_stack: ^3.0.0
+
+  # responsive
+  flutter_screenutil: ^5.9.3
+  flutter_platform_widgets: ^9.0.0
+  responsive_framework: ^1.5.1
+
+  # FILES, IMAGES
+  cached_network_image: ^3.4.1
+  image_picker: ^1.2.0
+  flutter_svg: ^2.2.1
+  lottie: ^3.3.2
+  extended_image: ^10.0.1
+  image_fade: ^0.6.2
+  file_picker: ^10.3.3
+  image: ^4.5.4
+
+  # Routing Navigation System
+  go_router: ^16.3.0
+
+  # Network & API
+  dio: ^5.9.0
+  retrofit: ^4.8.0
+  pretty_dio_logger: ^1.4.0
+
+  #Helper
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # FP
+  fpdart: ^1.2.0
+  rxdart: ^0.28.0
+  equatable: ^2.0.7
+
+  # State Management
+  hooks_riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.3
+  flutter_hooks: ^0.21.3+1
+
+  # Firebase
+  firebase_core: ^4.2.0
+
+  # Storage
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+  import_sorter: ^4.6.0
+
+  # Lints
+  very_good_analysis: ^10.0.0
+  custom_lint:
+  riverpod_lint: ^3.0.3
+  flutter_lints: ^6.0.0
+
+  # Code gen
+  build_runner:
+  retrofit_generator:
+  riverpod_generator:
+  freezed:
+  json_serializable:
+  flutter_gen_runner: ^5.12.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/
+    - assets/png/
+    - assets/svg/
+    - assets/fonts/
+
+  fonts:
+    - family: MyIcons
+      fonts:
+        - asset: assets/fonts/MyIcons.ttf
+
+    - family: TT-Interphases
+      fonts:
+        - asset: assets/fonts/TT-Interphases-Pro-Trial-Bold.ttf # 700
+        - asset: assets/fonts/TT-Interphases-Pro-Trial-Medium.ttf # 500
+        - asset: assets/fonts/TT-Interphases-Pro-Trial-Regular.ttf # 400
+        - asset: assets/fonts/TT-Interphases-Pro-Trial-Light.ttf # 300
+        - asset: assets/fonts/TT-Interphases-Pro-Trial-ExtraLight.ttf # 200
+
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Bold.ttf # 700
+        - asset: assets/fonts/Tajawal-Medium.ttf # 500
+        - asset: assets/fonts/Tajawal-Regular.ttf # 400
+        - asset: assets/fonts/Tajawal-Light.ttf # 300
+        - asset: assets/fonts/Tajawal-ExtraLight.ttf # 200
+
+flutter_gen:
+  output: lib/core/utils/gen/ # Optional (default: lib/gen/)
+  line_length: 80 # Optional (default: 80)
+
+  # Optional
+  integrations:
+    flutter_svg: true
+    rive: true
+    lottie: true
+
+# dart pub global activate flutter_gen
+
+# fluttergen -c assets_gen.yaml

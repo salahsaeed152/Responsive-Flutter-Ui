@@ -1,0 +1,10 @@
+flutter_native_splash:
+  color: "#171717"
+  android: true
+  ios: true
+  web: true
+
+  android_12:
+    color: "#171717"
+
+    # flutter clean && flutter pub get && dart run flutter_native_splash:create --path=flutter_native_splash.yaml

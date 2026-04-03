@@ -1,0 +1,11 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/png/app_logo.png"
+  web:
+    generate: true
+    image_path: "assets/png/app_logo.png"
+
+
+# run this command [flutter pub run flutter_launcher_icons -f flutter_launcher_icons.yaml]
