@@ -63,6 +63,39 @@ flutter run
 flutter analyze
 ```
 
+## Firebase Setup (Required)
+
+This repository does not store real Firebase secrets.
+
+1. Create platform config files from examples:
+
+```bash
+cp android/app/google-services.json.example android/app/google-services.json
+cp ios/Runner/GoogleService-Info.plist.example ios/Runner/GoogleService-Info.plist
+```
+
+2. Run the app with Firebase values via dart defines:
+
+```bash
+flutter run \
+  --dart-define=FIREBASE_PROJECT_ID=YOUR_PROJECT_ID \
+  --dart-define=FIREBASE_MESSAGING_SENDER_ID=YOUR_SENDER_ID \
+  --dart-define=FIREBASE_STORAGE_BUCKET=YOUR_STORAGE_BUCKET \
+  --dart-define=FIREBASE_ANDROID_API_KEY=YOUR_ANDROID_API_KEY \
+  --dart-define=FIREBASE_ANDROID_APP_ID=YOUR_ANDROID_APP_ID \
+  --dart-define=FIREBASE_IOS_API_KEY=YOUR_IOS_API_KEY \
+  --dart-define=FIREBASE_IOS_APP_ID=YOUR_IOS_APP_ID \
+  --dart-define=FIREBASE_IOS_BUNDLE_ID=YOUR_IOS_BUNDLE_ID \
+  --dart-define=FIREBASE_WEB_API_KEY=YOUR_WEB_API_KEY \
+  --dart-define=FIREBASE_WEB_APP_ID=YOUR_WEB_APP_ID \
+  --dart-define=FIREBASE_WEB_AUTH_DOMAIN=YOUR_WEB_AUTH_DOMAIN \
+  --dart-define=FIREBASE_WEB_MEASUREMENT_ID=YOUR_WEB_MEASUREMENT_ID \
+  --dart-define=FIREBASE_WINDOWS_API_KEY=YOUR_WINDOWS_API_KEY \
+  --dart-define=FIREBASE_WINDOWS_APP_ID=YOUR_WINDOWS_APP_ID \
+  --dart-define=FIREBASE_WINDOWS_AUTH_DOMAIN=YOUR_WINDOWS_AUTH_DOMAIN \
+  --dart-define=FIREBASE_WINDOWS_MEASUREMENT_ID=YOUR_WINDOWS_MEASUREMENT_ID
+```
+
 ## Notes
 
 - The initial route is `HomeScreen` (`/HomeRoute`).

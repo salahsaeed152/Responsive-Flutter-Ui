@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "328702313909",
-    "project_id": "reckit-ed657",
-    "storage_bucket": "reckit-ed657.firebasestorage.app"
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_STORAGE_BUCKET"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:328702313909:android:60e19e2c8a41a41d24c5fc",
+        "mobilesdk_app_id": "YOUR_ANDROID_APP_ID",
         "android_client_info": {
           "package_name": "com.reckit.reckit_flutter_task"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCTYtVJWo7FiwaQuQx9oqSfejyQgCVWhXQ"
+          "current_key": "YOUR_ANDROID_API_KEY"
         }
       ],
       "services": {
